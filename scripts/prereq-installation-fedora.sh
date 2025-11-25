@@ -1,0 +1,1 @@
+$ sudo dnf install make gcc cpio qemu patch curl python

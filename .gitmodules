@@ -1,0 +1,3 @@
+[submodule "embox"]
+	path = embox
+	url = git@github.com:stanislav-kidun/embox.git

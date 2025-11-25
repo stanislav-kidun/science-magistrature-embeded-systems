@@ -1,0 +1,1 @@
+sudo apt-get install build-essential gcc-multilib curl libmpc-dev python3 python-is-python3
